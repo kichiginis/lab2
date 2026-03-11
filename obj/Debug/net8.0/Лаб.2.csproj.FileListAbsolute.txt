@@ -1,0 +1,14 @@
+G:\РПМ 3курс\3 семестр\Лаб.2\obj\Debug\net8.0\Лаб.2.GeneratedMSBuildEditorConfig.editorconfig
+G:\РПМ 3курс\3 семестр\Лаб.2\obj\Debug\net8.0\Лаб.2.AssemblyInfoInputs.cache
+G:\РПМ 3курс\3 семестр\Лаб.2\obj\Debug\net8.0\Лаб.2.AssemblyInfo.cs
+G:\РПМ 3курс\3 семестр\Лаб.2\obj\Debug\net8.0\Лаб.2.csproj.CoreCompileInputs.cache
+G:\РПМ 3курс\3 семестр\Лаб.2\bin\Debug\net8.0\Лаб.2.exe
+G:\РПМ 3курс\3 семестр\Лаб.2\bin\Debug\net8.0\Лаб.2.deps.json
+G:\РПМ 3курс\3 семестр\Лаб.2\bin\Debug\net8.0\Лаб.2.runtimeconfig.json
+G:\РПМ 3курс\3 семестр\Лаб.2\bin\Debug\net8.0\Лаб.2.dll
+G:\РПМ 3курс\3 семестр\Лаб.2\bin\Debug\net8.0\Лаб.2.pdb
+G:\РПМ 3курс\3 семестр\Лаб.2\obj\Debug\net8.0\Лаб.2.dll
+G:\РПМ 3курс\3 семестр\Лаб.2\obj\Debug\net8.0\refint\Лаб.2.dll
+G:\РПМ 3курс\3 семестр\Лаб.2\obj\Debug\net8.0\Лаб.2.pdb
+G:\РПМ 3курс\3 семестр\Лаб.2\obj\Debug\net8.0\Лаб.2.genruntimeconfig.cache
+G:\РПМ 3курс\3 семестр\Лаб.2\obj\Debug\net8.0\ref\Лаб.2.dll
